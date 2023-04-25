@@ -1,6 +1,6 @@
 ### 📂 PoliceOffice Groupeware(일석이조 지구대 관리자 페이지) Wiki
 ---
-01 소개
+  01 소개
 
 '일석이조 지구대 관리자 페이지'는 지구대 및 경찰서에서 사용 가능한 그룹웨어 입니다.
 <br>
@@ -8,7 +8,7 @@
 
 ----
 
-02 목차
+  02 목차
 
 + Business Logic & DB
   + [Business Logic](https://github.com/ckdtls1124/Groupware_Project/wiki/Business-Logic-&-DB#business-logic)
