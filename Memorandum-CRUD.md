@@ -1,2 +1,10 @@
-## 01 서버 구성
-<img height="500px" src="https://user-images.githubusercontent.com/116870719/234188186-d9ffd548-0cc8-49af-8a21-623685845672.png"/>
+## 01 구성
+
+- 서버단 구성 
+![image](https://user-images.githubusercontent.com/116870719/234191888-978aae01-9e75-4576-988b-0d0bf7f6b7e7.png)
+
+
+
+- View단 구성
+![image](https://user-images.githubusercontent.com/116870719/234191716-a7527981-1f6c-4ace-b2c0-9cec2721bd73.png)
+
