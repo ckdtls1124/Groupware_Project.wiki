@@ -15,7 +15,7 @@
   + [DB 구성](https://github.com/ckdtls1124/Groupware_Project/wiki/Business-Logic-&-DB#db-%EA%B5%AC%EC%84%B1)
 
 + 결재문서 
-  + 서버 구성
+  + [구성](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#01-%EA%B5%AC%EC%84%B1)
   + 작성(create)
   + 수정(update)
   + 조회(read)
@@ -23,13 +23,13 @@
   + View 
 
 + 영화 API(Kobis API)
-  + 서버 구성
+  + 구성
   + API 접속
   + JSON 처리
   + View
 
 + Chatbot
-  + 서버 구성
+  + 구성
   + Komoran API
   + View
 
