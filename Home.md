@@ -1,4 +1,4 @@
-### 📂 PoliceOffice Groupeware(일석이조 지구대 관리자 페이지) Wiki
+### 📂 PoliceOffice Groupeware Wiki
 ---
   01 소개
 
