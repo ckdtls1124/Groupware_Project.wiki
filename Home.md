@@ -12,8 +12,8 @@
 02 목차
 
 + Business Logic & DB
-  + Business Logic
-  + DB
+  + [Business Logic](https://github.com/ckdtls1124/Groupware_Project/wiki/Business-Logic-&-DB#business-logic)
+  + [DB 구성](https://github.com/ckdtls1124/Groupware_Project/wiki/Business-Logic-&-DB#db-%EA%B5%AC%EC%84%B1)
 
 + 결재문서 
   + 서버 구성
