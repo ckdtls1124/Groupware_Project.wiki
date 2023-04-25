@@ -16,10 +16,20 @@
 
 + 결재문서 
   + [구성](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#01-%EA%B5%AC%EC%84%B1)
-  + 작성(create)
-  + 수정(update)
-  + 조회(read)
-  + 삭제(delete)
+  + 문서
+    + 작성(create)
+    + 수정(update)
+    + 조회(read)
+    + 삭제(delete)
+  + 결재선 
+    + 생성(create)
+    + 지정(update)
+    + 삭제(delete)
+  + 첨부 파일
+    + 첨부(create)
+    + 조회(read)
+    + 수정(update)
+    + 삭제(delete)
   + View 
 
 + 영화 API(Kobis API)
