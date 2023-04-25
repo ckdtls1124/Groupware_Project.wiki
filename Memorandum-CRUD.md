@@ -1,0 +1,1 @@
+This is Wiki for Memorandum CRUD
