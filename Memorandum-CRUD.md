@@ -4,6 +4,10 @@
     | --- | --- |
     | <img height="400px" src="https://user-images.githubusercontent.com/116870719/234191888-978aae01-9e75-4576-988b-0d0bf7f6b7e7.png"/> | <img height="200px" src="https://user-images.githubusercontent.com/116870719/234191716-a7527981-1f6c-4ace-b2c0-9cec2721bd73.png"/> |
 
+ | MemorandumDB |
+ | --- |
+ | <img height="700px" src="https://user-images.githubusercontent.com/116870719/234473173-9df4527f-9bad-4be8-9b71-b964a4f49fd1.png" /> |
+
   - **Serivce의 MemorandumService 클래스는 MemorandumCRUD 인터페이스를 Override**
     <br>
     :heavy_exclamation_mark: 이를 통해, 사용되고 있는 기능을 직관적으로 볼 수 있습니다.
@@ -11,10 +15,6 @@
     public interface MemorandumCRUD{}
     public class MemorandumService implements MemorandumCRUD{}
     ```
- | MemorandumDB |
- | --- |
- | <img height="700px" src="https://user-images.githubusercontent.com/116870719/234473173-9df4527f-9bad-4be8-9b71-b964a4f49fd1.png" /> |
-
 
 ## - 결재문서
 
