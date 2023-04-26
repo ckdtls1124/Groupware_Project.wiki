@@ -25,7 +25,7 @@
   + [결재선](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EA%B2%B0%EC%9E%AC%EC%84%A0)
     + [선행 조건](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%84%A0%ED%96%89-%EC%A1%B0%EA%B1%B4-1)
     + [생성(create)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%83%9D%EC%84%B1create)
-    + [지정(update)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%88%98%EC%A0%95update-1)
+    + [수정(update)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%88%98%EC%A0%95update-1)
     + [결재자의 (승인/반려) 처리](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EA%B2%B0%EC%9E%AC%EC%9E%90%EC%9D%98-%EC%8A%B9%EC%9D%B8%EB%B0%98%EB%A0%A4-%EC%B2%98%EB%A6%AC)
     + [삭제(delete)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%82%AD%EC%A0%9Cdelete)
   + [첨부 파일](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%B2%A8%EB%B6%80-%ED%8C%8C%EC%9D%BC)
