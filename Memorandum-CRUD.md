@@ -286,12 +286,7 @@
 <br>
 <br>
 
-## - 수정(update)
-
-<br>
-<br>
-
-## - 삭제(delete)
+## - 수정(update) 및 삭제(delete)
 
 <br>
 <br>
