@@ -145,7 +145,7 @@
 <br>
 <br>
 
-### - 결재자의 (승인/반려) 처리
+## - 결재자의 (승인/반려) 처리
   - :label: 결재문서 작성 시, Approved_member 테이블의 approved 칼럼은 0(대기)로 지정됩니다.
   - :label: **Ajax** : 승인 또는 반려를 클릭 시, javascript로 클릭 이벤트가 발생한 곳의 index를 data로 전달하여, 승인 또는 반려 여부를 지정한 후, <br>
     Approved_member 테이블의 approved 항목을 업데이트 합니다.
