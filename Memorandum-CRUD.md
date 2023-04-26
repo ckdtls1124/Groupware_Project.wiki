@@ -5,7 +5,7 @@
 | <img height="400px" src="https://user-images.githubusercontent.com/116870719/234191888-978aae01-9e75-4576-988b-0d0bf7f6b7e7.png"/> | <img height="200px" src="https://user-images.githubusercontent.com/116870719/234191716-a7527981-1f6c-4ace-b2c0-9cec2721bd73.png"/> |
 
 
-## - 문서
+## - 결재문서
 
 ### 선행 조건
   - :label: **HttpSession, Principal** : 결재문서 CRUD를 하기 위해서는 로그인한 정보를 HttpSession에 저장하는 작업이 선행되어야 합니다.
