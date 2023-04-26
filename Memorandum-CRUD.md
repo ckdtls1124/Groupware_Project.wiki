@@ -73,7 +73,7 @@
         model.addAttribute("MemorandumDto", memorandumDto);
         return "memorandum/MemorandumWrite";
     ```
-  - :label: **MemorandumCRUD, MemorandumFileService** : 작성을 실행하면, [결재선이 지정](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%83%9D%EC%84%B1create)되고, 결재문서, [결재문서 첨부파일](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%B2%A8%EB%B6%80create)이 들어갑니다.
+  - :label: **MemorandumCRUD, MemorandumFileService** : 작성을 실행하면, [결재선이 지정](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%83%9D%EC%84%B1create)되고, 결재문서, [결재문서 첨부파일](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%B2%A8%EB%B6%80create)이 작성(또는 생성) 됩니다.
   ---
 
 ### - 수정(update)
