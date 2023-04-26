@@ -17,6 +17,21 @@
           Long policeId= policeLoginService.findPoliceIdByEmail(principal.getName());
           currentPoliceIdSession.setAttribute("currentPoliceId", policeId.toString());
     ```
+  - :label: **PoliceEntity** : 결재문서 작성 시, Session에 저장된 PoliceId를 이용하여 PoliceEntity를 제작합니다.
+    ```java
+        //    session의 PoliceId를 Long 타입으로 변환
+    public Long changeStringPoliceIdLongPoliceId(HttpSession currentSession) {
+        Long policeId = Long.valueOf(String.valueOf(currentSession.getAttribute("currentPoliceId")));
+        return policeId;
+    }
+
+    //    경찰 Entity 제작
+    public PoliceEntity makePoliceEntityWithSessionPoliceId(Long policeId) {
+        PoliceEntity policeEntity = new PoliceEntity();
+        policeEntity.setPoliceId(policeId);
+        return policeEntity;
+    }
+    ```
 
 
 ```java
