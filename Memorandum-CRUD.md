@@ -17,11 +17,6 @@
 ### - 선행 조건
   - :label: **ApprovingMemberAllEntity** : 회원가입 시, ApprovingMemberAllEntity라는 결재선 테이블에 '이름', '부서명' 이 들어갑니다.
     ```java
-    @Controller
-    @RequestMapping("/police")
-    @RequiredArgsConstructor
-    public class PoliceController {
-
         //경찰관 추가 form Post
     @PostMapping("/insert")
     public String policeAdd(PoliceDto policeDto) {
@@ -29,8 +24,6 @@
         memorandumService.addApprovingMemberAllEntity(policeDto.getPoliceName(), policeDto.getDept().getDeptName());
         policeService.policeAdd(policeDto);
         return "redirect:/index";
-    }
-    }
     ```
 
   - :label: **HttpSession, Principal** : 결재문서 CRUD를 하기 위해서는 로그인한 정보를 HttpSession에 저장하는 작업이 선행되어야 합니다.  <br>
