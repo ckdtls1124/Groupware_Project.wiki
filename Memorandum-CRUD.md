@@ -61,7 +61,7 @@
 
 ### 작성(create)
 
-  - :label: **List<AprovingMemberAllDto>** : 작성 페이지로 이동시에는 전체 결재자 목록을 전달한다. 
+  - :label: **List\<AprovingMemberAllDto\>** : 작성 페이지로 이동시에는 전체 결재자 목록을 전달한다. 
   - :label: **MemorandumCRUD, MemorandumFileService** : 작성을 실행하면, 결재선이 지정되고, 결재문서, 결재문서 첨부파일이 들어간다.
     ```java
     @Controller
