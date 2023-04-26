@@ -206,6 +206,15 @@
 <br>
 
 ## - 선행 조건
+  - :label: **application.yml** : application.yml 폴더에 파일 저장 위치, 파일 크기를 지정합니다.
+  ```yaml
+  spring:
+   servlet:
+    multipart:
+      max-file-size: 500MB
+      max-request-size: 500MB
+      location: C:\Users\Public\PoliceOfficeUploadFiles\Files
+  ```
 
 <br>
 <br>
