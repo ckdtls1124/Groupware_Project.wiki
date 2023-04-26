@@ -30,6 +30,7 @@
   + [첨부 파일](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%B2%A8%EB%B6%80-%ED%8C%8C%EC%9D%BC)
     + [선행 조건](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%84%A0%ED%96%89-%EC%A1%B0%EA%B1%B4-2)
     + [첨부(create)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%B2%A8%EB%B6%80create)
+    + [첨부파일 다운로드](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%B2%A8%EB%B6%80%ED%8C%8C%EC%9D%BC-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
     + [조회(read)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%A1%B0%ED%9A%8Cread)
     + [수정(update)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%88%98%EC%A0%95update)
     + [삭제(delete)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%82%AD%EC%A0%9Cdelete-1)
