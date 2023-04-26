@@ -70,8 +70,62 @@
     }
     ```
 
- 
-
-
 
 ## - View
+  - 🏷️ 자바스크립트에서 '이번 주', '다음 주', 'yyyyMMdd'을 구분
+    ```javascript
+    //전송버튼 클릭이되면 질문을 텍스트 화면에 표현
+    function btnMsgSendClicked() {
+    let question = document.querySelector('#question').value.trim();
+
+    if (question == "" || question.length < 2) return;
+
+    // 영화 API를 사용하여, 박스오피스 조회를 위해, yyyyMMdd 입력을 분류한다.
+    if (!isNaN(question)) {
+    sendMessageForMovieDailyBoxOffice(question);
+    } 
+    // 영화  API를 사용하여, 이번/다음 주 개봉 예정작을 보여주기 위해, '이번', '다음' 키워드를 분류한다.
+    else if (question.includes("이번") || question.includes("다음")) {
+    sendMessageForMovieComingSoon(question);
+    } else {
+    //그외 메세지 서버로 전달
+    sendMessageForContact(question);
+    }
+    var message = inputTagString(question);
+    showMessage(message);//사용자가 입력한 메세지 채팅창에 출력
+    $("#question").val("");//질문 input 리셋
+    }
+    ```
+  - 🏷️ 일일 박스오피스 또는 금주(차주) 개봉작 출력은 Thymeleaf(template engine)으로 처리
+    ```html
+           <!--  영화 정보 조회 기능-->
+        <th:block th:if="${dailyBoxOfficeData}">
+            <div class="part" >
+                <p th:text="${dailyBoxOfficeData.boxOfficeResult.showRange}"></p>
+            </div>
+            <div>
+                <div class="part" th:each="eachMovie : ${dailyBoxOfficeData.boxOfficeResult.dailyBoxOfficeList}">
+                    <p>
+                        <span th:text="${eachMovie.rnum}"></span>&nbsp;
+                        <span th:text="${eachMovie.movieNm}"></span>&nbsp;
+                        <span th:text="${eachMovie.openDt}"></span>
+                    </p>
+                </div>
+            </div>
+        </th:block>
+
+    <!--        개봉 예정작 조회-->
+        <th:block th:if="${comingSoonMovieList}">
+            <div class="part" >
+                <p>조회하신 주의 개봉작입니다.</p>
+            </div>
+            <div>
+                <div class="part">
+                    <p th:each="eachMovie : ${comingSoonMovieList}">
+                        <span th:text="${eachMovie.value}"></span>&nbsp;
+                        <span th:text="${eachMovie.key}"></span>&nbsp;
+                    </p>
+                </div>
+            </div>
+        </th:block>
+    ```
