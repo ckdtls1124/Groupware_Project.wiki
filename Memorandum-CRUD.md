@@ -33,7 +33,8 @@
     }
     ```
 
-  - :label: **HttpSession, Principal** : 결재문서 CRUD를 하기 위해서는 로그인한 정보를 HttpSession에 저장하는 작업이 선행되어야 합니다.
+  - :label: **HttpSession, Principal** : 결재문서 CRUD를 하기 위해서는 로그인한 정보를 HttpSession에 저장하는 작업이 선행되어야 합니다.  <br>
+           결재문서 작성 시, Session에 저장된 PoliceId를 이용하여 PoliceEntity를 제작합니다.
     ```java
     //    현재 로그인한 경찰관에 대한, ID 값을 Session에 넣는다.
       @GetMapping("/index")
@@ -41,22 +42,7 @@
           Principal principal = request.getUserPrincipal();
           Long policeId= policeLoginService.findPoliceIdByEmail(principal.getName());
           currentPoliceIdSession.setAttribute("currentPoliceId", policeId.toString());
-    ```
-  - :label: **PoliceEntity** : 결재문서 작성 시, Session에 저장된 PoliceId를 이용하여 PoliceEntity를 제작합니다.
-    ```java
-        //    session의 PoliceId를 Long 타입으로 변환
-    public Long changeStringPoliceIdLongPoliceId(HttpSession currentSession) {
-        Long policeId = Long.valueOf(String.valueOf(currentSession.getAttribute("currentPoliceId")));
-        return policeId;
-    }
-
-    //    경찰 Entity 제작
-    public PoliceEntity makePoliceEntityWithSessionPoliceId(Long policeId) {
-        PoliceEntity policeEntity = new PoliceEntity();
-        policeEntity.setPoliceId(policeId);
-        return policeEntity;
-    }
-    ```
+    ``` 
 
 ---
 ### - 작성(create)
