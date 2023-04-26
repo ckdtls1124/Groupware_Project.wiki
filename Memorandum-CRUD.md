@@ -107,12 +107,25 @@
 # - 결재선
 
 ## - 선행 조건
-  - ❗ 결재선은 [Approved_member](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#%EC%A0%84%EC%B2%B4-%ED%8C%8C%EC%9D%BC-%EA%B5%AC%EC%84%B1-%EB%B0%8F-db)테이블입니다.
   - :label: 경찰관이 회원가입을 하게 되면, [Approving_member](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#%EC%A0%84%EC%B2%B4-%ED%8C%8C%EC%9D%BC-%EA%B5%AC%EC%84%B1-%EB%B0%8F-db)테이블로 경찰관의 '이름', '부서명'이 들어갑니다.
+  - ❗ 결재선은 [Approved_member](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#%EC%A0%84%EC%B2%B4-%ED%8C%8C%EC%9D%BC-%EA%B5%AC%EC%84%B1-%EB%B0%8F-db)테이블입니다.
 
 ## - 생성(create)
+  - :label: 결재문서 작성 시, 결재선을 지정합니다.(1명 지정 가능)
 
-## - 지정(update)
+## - 수정(update)
+  - :label: 결재문서 수정 시, 지정된 결재선을 출력하고, 새로운 결재선을 지정할 수 있습니다.
+
+### - 결재자의 (승인/반려) 처리
+    ```java
+        //    결재자가 결재 승인(반려) 실행
+    @PostMapping("/approve")
+    public ResponseEntity<String> approveMemo(@RequestParam("approveNum") String index, HttpSession currentSession, @RequestParam("currentMemoId") String memorandumId) {
+        Long policeIdLong = memorandumService.changeStringPoliceIdLongPoliceId(currentSession);
+        memorandumService.updateApprovedInMemoApprovingMember(index, policeIdLong, memorandumId);
+        return new ResponseEntity<>(index, HttpStatus.OK);
+    }
+    ```
 
 ## - 삭제(delete)
 
