@@ -34,6 +34,8 @@
     + [첨부파일 다운로드](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%B2%A8%EB%B6%80%ED%8C%8C%EC%9D%BC-%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C)
     + [조회(read)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%A1%B0%ED%9A%8Cread)
     + [수정(update) 및 삭제(delete)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%88%98%EC%A0%95update-%EB%B0%8F-%EC%82%AD%EC%A0%9Cdelete)
+  + [View](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#view)
+    + [페이지 구분](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B5%AC%EB%B6%84)
 
 + [영화 API(Kobis API)](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API))
   + [구성](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API)#--%EA%B5%AC%EC%84%B1)
