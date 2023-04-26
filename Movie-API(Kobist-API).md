@@ -77,10 +77,13 @@
         return movieResponse;
     }
   ```
+  - ❗ 영화(Kobis) API에서 제공하는 응답 구조에 따라, DTO 필드 구성 <br>
+   <img width="500px" src="https://user-images.githubusercontent.com/116870719/234595496-cd66dae4-5ae5-4849-8cc2-49f9e7b32c94.png"/>
+
 
 
 
 
 ## - View 
-
+  - 🏷️ : DTO에 선언된 필드명을 적절하게 사용하여, 필요한 내용을 Thymeleaf (template engine)을 이용하여 출력
  
