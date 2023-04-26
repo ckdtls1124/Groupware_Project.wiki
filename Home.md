@@ -46,6 +46,7 @@
 
 + [Chatbot(with 영화(Kobis) API)](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot(with-%EC%98%81%ED%99%94(Kobis)-API))
   + [구성](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot#--%EA%B5%AC%EC%84%B1)
-  + [Komoran API](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot#--komoran-api)
-  + [View](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot#--view)
+  + [Komoran API](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot(with-%EC%98%81%ED%99%94(Kobis)-API)#--komoran-api)
+  + [Service단](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot(with-%EC%98%81%ED%99%94(Kobis)-API)#--service%EB%8B%A8)
+  + [View](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot(with-%EC%98%81%ED%99%94(Kobis)-API)#--view)
 
