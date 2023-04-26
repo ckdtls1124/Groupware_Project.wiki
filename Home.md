@@ -23,10 +23,12 @@
     + 조회(read)
     + 삭제(delete)
   + 결재선 
+    + 선행 조건
     + 생성(create)
     + 지정(update)
     + 삭제(delete)
   + 첨부 파일
+    + 선행 조건
     + 첨부(create)
     + 조회(read)
     + 수정(update)
