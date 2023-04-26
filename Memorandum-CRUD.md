@@ -7,7 +7,8 @@
     | MemorandumDB |
     | --- |
     | <img height="700px" src="https://user-images.githubusercontent.com/116870719/234473173-9df4527f-9bad-4be8-9b71-b964a4f49fd1.png" /> |
-
+ > Approving_member 테이블은 전체 경찰관의 이름과 부서명을 데이터로 가지고 있습니다.
+ > Approved_member 테이블은 특정 결재문서의 ID 대해, 특정된 결재선의 ID를 가지고 있습니다.
   - **Serivce의 MemorandumService 클래스는 MemorandumCRUD 인터페이스를 Override**
     <br>
     :heavy_exclamation_mark: 이를 통해, 사용되고 있는 기능을 직관적으로 볼 수 있습니다.
