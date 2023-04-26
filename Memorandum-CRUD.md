@@ -11,6 +11,10 @@
     public interface MemorandumCRUD{}
     public class MemorandumService implements MemorandumCRUD{}
     ```
+ | MemorandumDB |
+ | --- |
+ | <img height="700px" src="https://user-images.githubusercontent.com/116870719/234473173-9df4527f-9bad-4be8-9b71-b964a4f49fd1.png" /> |
+
 
 ## - 결재문서
 
