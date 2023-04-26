@@ -61,7 +61,7 @@
 
 ### - 조회(read)
   - :label: **[org.springframework.data.domain.pageable](https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/domain/Pageable.html)** : 결재문서 조회는 springframework의 pageable 인터페이스로 페이지별 리스트를 출력합니다.
-    > org.springframework.data.domain.pageable vs java.awt.print.pageable ❗ 서로 다르다.
+    > ❗ org.springframework.data.domain.pageable vs java.awt.print.pageable ❗
 
       ```java
       //    나의 결재문서 송신함(검색어가 있고 없고의 차이로 보여준다.)
