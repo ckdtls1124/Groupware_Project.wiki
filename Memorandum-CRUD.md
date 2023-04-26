@@ -25,7 +25,7 @@
 ## - 선행 조건
   - :label: **ApprovingMemberAllEntity** : 회원가입 시, ApprovingMemberAllEntity라는 결재선 테이블에 '이름', '부서명' 이 들어갑니다.
     ```java
-        //경찰관 추가 form Post
+ //경찰관 추가 form Post
     @PostMapping("/insert")
     public String policeAdd(PoliceDto policeDto) {
     //        경찰관 가입 시, ApprovingMemberAllEntity에 경찰이름, 부서명 넣기
