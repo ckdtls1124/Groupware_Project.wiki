@@ -13,9 +13,58 @@
 
   - :label: 영화(Kobis API) API는 DB 테이블이 없습니다. 
 
+# - API 접속 
+  - :label: **일간박스오피스 조회, HttpURLConnection** : 영화 API에서 제공하는 URL을 HttpURLConnection 클래스로 접근하여 데이터 추출 <br>
+    > ***URL*** : searchDailyBoxOfficeList.json?key={keyvalue}&_targetDt={yyyyMMdd}_
 
+      ```java
+       //    searchDailyBoxOfficeList 일간 박스오피스 출력
+       public static String getMovieDataWithSelectedDateBoxOffice(String targetDateTime) throws IOException {
+        String myKeyNum = "d5ed5c2a608d3ca08ee86c8fae2ce639";
 
-# - API 접속
+          StringBuilder urlBuilder = new StringBuilder("http://www.kobis.or.kr/kobisopenapi/webservice/rest/boxoffice/searchDailyBoxOfficeList.json"); /*URL*/
+        urlBuilder.append("?" + URLEncoder.encode("key", "UTF-8") + "=" + myKeyNum); /*Service Key*/
+        urlBuilder.append("&" + URLEncoder.encode("targetDt", "UTF-8") + "=" + targetDateTime);
+
+          URL url = new URL(urlBuilder.toString());
+          HttpURLConnection conn = (HttpURLConnection) url.openConnection();
+          conn.setRequestMethod("GET");
+          conn.setRequestProperty("Content-type", "application/json");
+          System.out.println("Response code: " + conn.getResponseCode());
+          BufferedReader rd;
+          if (conn.getResponseCode() >= 200 && conn.getResponseCode() <= 300) {
+              rd = new BufferedReader(new InputStreamReader(conn.getInputStream()));
+          } else {
+              rd = new BufferedReader(new InputStreamReader(conn.getErrorStream()));
+          }
+          StringBuilder sb = new StringBuilder();
+          String line;
+         while ((line = rd.readLine()) != null) {
+              sb.append(line);
+          }
+          rd.close();
+           conn.disconnect();
+          return sb.toString();
+       }
+      ```
+  - 🎥 **금주 및 차주 개봉작 조회** : 금주 및 차주 개봉작을 조회하는 기능 _customized_. 해당 기능은 50개의 영화를 전체 조회(searchMovieList)하는 것이 선행되어야 합니다. <br> 
+    > ***URL*** : searchMovieList.json?key={key value}&_openStartDt=2023&openEndDt=2023_&itemPerPage=50
+    ```java
+    //    금주 및 차주 개봉작 조회
+    public static String getComingSoonMovies() throws IOException {
+        String myKeyNum = "d5ed5c2a608d3ca08ee86c8fae2ce639";
+        String currentYear = "2023";
+
+        StringBuilder urlBuilder = new StringBuilder("http://www.kobis.or.kr/kobisopenapi/webservice/rest/movie/searchMovieList.json"); /*URL*/
+        urlBuilder.append("?" + URLEncoder.encode("key", "UTF-8") + "=" + myKeyNum); /*Service Key*/
+        urlBuilder.append("&" + URLEncoder.encode("openStartDt", "UTF-8") + "=" + currentYear);
+        urlBuilder.append("&" + URLEncoder.encode("openEndDt", "UTF-8") + "=" + currentYear);
+        urlBuilder.append("&" + URLEncoder.encode("itemPerPage", "UTF-8") + "=50");
+
+    //  <--- 이하 동문(일일 박스오피스 코드와 동일) --->
+
+    ```
+
 
 # - JSON 처리
 
