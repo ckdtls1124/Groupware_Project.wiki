@@ -43,7 +43,7 @@
   + [JSON 처리](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API)#--json-%EC%B2%98%EB%A6%AC)
   + [View](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API)#--view)
 
-+ [Chatbot(with 영화(Kobis) API)](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot)
++ [Chatbot(with 영화(Kobis) API)](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot(with-%EC%98%81%ED%99%94(Kobis)-API))
   + [구성](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot#--%EA%B5%AC%EC%84%B1)
   + [Komoran API](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot#--komoran-api)
   + [View](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot#--view)
