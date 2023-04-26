@@ -228,18 +228,14 @@
     
      //   작성============================================
     public Long putFileIntoDB(MultipartFile multiFile, MemorandumDto memorandumDto, Long memorandumId, Long sessionPoliceIdLong) throws IOException {
-
     //        작성한 결재 문서 찾기
         Optional<MemorandumEntity> memorandumEntity = memorandumRepository.findById(memorandumId);
 
         if (memorandumEntity.isPresent() && !multiFile.isEmpty()) {
-
             String origName = multiFile.getOriginalFilename();
             String uuid = UUID.randomUUID().toString();
             String extension = origName.substring(origName.lastIndexOf("."));
-
             System.out.println("This is extension in file's original name :" + extension);
-
             String savedName = uuid + extension;
             String savedPath = uploadPath + savedName;
 
@@ -248,20 +244,13 @@
             PoliceEntity policeEntity = new PoliceEntity();
             policeEntity.setPoliceId(sessionPoliceIdLong);
 
-
     //        위에서 찾은 memorandumEntity를 넣는다.
             MemorandumFileEntity memoFile = MemorandumFileEntity.builder().memorandumFileOriginalName(origName).memorandumFileSavedName(savedName).memorandumFilePath(savedPath).memorandumEntity(memorandumEntity.get()).police(policeEntity).build();
-
             multiFile.transferTo(new File(savedPath));
-
             MemorandumFileEntity savedFile = memorandumFileRepository.save(memoFile);
-
             return savedFile.getMemorandumFileId();
-
         }
-
         return null;
-
     }
     //   작성============================================
     ```
