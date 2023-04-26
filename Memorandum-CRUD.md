@@ -75,7 +75,7 @@
 <br>
 <br>
 
-## - 조회(read)
+## - 조회(read) : 결재문서 송신함
   - :label: **[org.springframework.data.domain.pageable](https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/domain/Pageable.html)** : 결재문서 조회는 springframework의 pageable 인터페이스로 페이지별 리스트를 출력합니다.
     > ❗ org.springframework.data.domain.pageable vs java.awt.print.pageable ❗
 
@@ -111,6 +111,13 @@
             System.out.println("This is memo's title :"+each.getMemorandumTitle());
           }
        ```
+
+<br>
+<br>
+
+## - 조회(read) : 결재문서 수신함
+
+  - :label: 현재 로그인한 경찰의 정보가 입력된 Police Entity가 결재선으로 지정된 결재문서의 '제목', '작성일'을 출력합니다. 
 
 <br>
 <br>
