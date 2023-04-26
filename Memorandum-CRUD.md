@@ -99,7 +99,7 @@
         for(MemorandumDto each:memorandumDtoPage){
             System.out.println("This is memo's title :"+each.getMemorandumTitle());
           }
-      ```
+       ```
 
 ## - 삭제(delete)
   - :label: 결재문서를 삭제하면, 결재문서 내용, 첨부 파일도 삭제됩니다.
@@ -117,15 +117,51 @@
   - :label: 결재문서 수정 시, 지정된 결재선을 출력하고, 새로운 결재선을 지정할 수 있습니다.
 
 ### - 결재자의 (승인/반려) 처리
-    ```java
-        //    결재자가 결재 승인(반려) 실행
-       @PostMapping("/approve")
-       public ResponseEntity<String> approveMemo(@RequestParam("approveNum") String index, HttpSession currentSession, @RequestParam("currentMemoId") String memorandumId) {
+  - :label: 결재문서 작성 시, Approved_member 테이블의 approved 칼럼은 0(대기)로 지정됩니다.
+  - :label: **Ajax** : 승인 또는 반려를 클릭 시, javascript로 클릭 이벤트가 발생한 곳의 index를 data로 전달하여, 승인 또는 반려 여부를 지정한 후, <br>
+    Approved_member 테이블의 approved 항목을 업데이트 합니다.
+    ```javascript
+    // Memo 승인/반려 처리
+    const approveMemo = document.querySelectorAll('.approveMemo');
+    const memorandumId = document.querySelector('.currentMemoId');
+
+    approveMemo.forEach((el, index)=>{
+     el.addEventListener('click', (e)=>{
+        e.preventDefault();
+        
+        if(e.currentTarget === e.target){
+            console.log("This is "+index);
+
+            $.ajax({
+                url: "/memo/approve",
+                method: "post",
+                dataType: "JSON",
+                data: {"approveNum" : index,
+                        "currentMemoId" : memorandumId.value},
+                success: function(successData){
+                    if(successData == '0'){
+                        confirm("승인 하시겠습니까?");
+                    } else {
+                        confirm("반려 하시겠습니까?");
+                    }
+                   }
+               })
+           }     
+       });
+    });    
+    ```
+   - :label: **RestController** : Ajax로 받은 값을 RestController의 메소드로 전달합니다. <br> approved 칼럼의 
+업데이트가 완료 되면, RestController가 전달한 값으로 javascript 'confirm'함수를 실행합니다.
+      ```java
+          //    결재자가 결재 승인(반려) 실행
+      @PostMapping("/approve")
+      public ResponseEntity<String> approveMemo(@RequestParam("approveNum") String index, HttpSession currentSession, @RequestParam("currentMemoId") String memorandumId) {
         Long policeIdLong = memorandumService.changeStringPoliceIdLongPoliceId(currentSession);
         memorandumService.updateApprovedInMemoApprovingMember(index, policeIdLong, memorandumId);
         return new ResponseEntity<>(index, HttpStatus.OK);
-       }
-    ```
+      }
+      ```
+
 
 ## - 삭제(delete)
 
