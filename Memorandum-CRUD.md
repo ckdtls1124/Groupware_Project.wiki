@@ -13,7 +13,7 @@
     ```
 
 ## - 결재문서
----
+
 ### - 선행 조건
   - :label: **ApprovingMemberAllEntity** : 회원가입 시, ApprovingMemberAllEntity라는 결재선 테이블에 '이름', '부서명' 이 들어갑니다.
     ```java
@@ -37,7 +37,6 @@
           currentPoliceIdSession.setAttribute("currentPoliceId", policeId.toString());
     ``` 
 
----
 ### - 작성(create)
 
   - :label: **List\<AprovingMemberAllDto\>** : 작성 페이지로 이동시에는 [전체 결재자 목록](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%84%A0%ED%96%89-%EC%A1%B0%EA%B1%B4-1)을 전달합니다. 
@@ -53,7 +52,7 @@
         return "memorandum/MemorandumWrite";
     ```
   - :label: **MemorandumCRUD, MemorandumFileService** : 작성을 실행하면, [결재선이 지정](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%83%9D%EC%84%B1create)되고, 결재문서, [결재문서 첨부파일](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%B2%A8%EB%B6%80create)이 작성(또는 생성) 됩니다.
-  ---
+
 
 ### - 수정(update)
 
