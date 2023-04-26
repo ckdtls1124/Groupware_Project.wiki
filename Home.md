@@ -21,7 +21,7 @@
     + [작성(create)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%9E%91%EC%84%B1create)
     + [수정(update)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%88%98%EC%A0%95update)
     + [조회(read)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%A1%B0%ED%9A%8Cread)
-    + [삭제(delete)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#%EC%82%AD%EC%A0%9Cdelete)
+    + [삭제(delete)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%82%AD%EC%A0%9Cdelete)
   + [결재선](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EA%B2%B0%EC%9E%AC%EC%84%A0)
     + [선행 조건](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%84%A0%ED%96%89-%EC%A1%B0%EA%B1%B4-1)
     + [생성(create)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%83%9D%EC%84%B1create)
