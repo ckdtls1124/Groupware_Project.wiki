@@ -17,6 +17,7 @@
 + 결재문서 
   + [구성](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#01-%EA%B5%AC%EC%84%B1)
   + 문서
+    + [선행 조건](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#%EC%84%A0%ED%96%89-%EC%A1%B0%EA%B1%B4)
     + [작성(create)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#%EC%9E%91%EC%84%B1create)
     + 수정(update)
     + 조회(read)
