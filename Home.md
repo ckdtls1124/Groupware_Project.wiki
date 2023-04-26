@@ -14,7 +14,7 @@
   + [Business Logic](https://github.com/ckdtls1124/Groupware_Project/wiki/Business-Logic-&-DB#business-logic)
   + [DB 구성](https://github.com/ckdtls1124/Groupware_Project/wiki/Business-Logic-&-DB#db-%EA%B5%AC%EC%84%B1)
 
-+ [결재문서](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EA%B2%B0%EC%9E%AC%EB%AC%B8%EC%84%9C) 
++ [결재문서](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD) 
   + [구성](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#01-%EA%B5%AC%EC%84%B1)
   + [결재문서](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EA%B2%B0%EC%9E%AC%EB%AC%B8%EC%84%9C)
     + [선행 조건](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#%EC%84%A0%ED%96%89-%EC%A1%B0%EA%B1%B4)
