@@ -62,6 +62,38 @@
 ### - 조회(read)
   - :label: **[org.springframework.data.domain.pageable](https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/domain/Pageable.html)** : 결재문서 조회는 springframework의 pageable 인터페이스로 페이지별 리스트를 출력합니다.
   > org.springframework.data.domain.pageable vs java.awt.print.pageable ❗ 서로 다르다.
+    ```java
+        //    나의 결재문서 송신함(검색어가 있고 없고의 차이로 보여준다.)
+    @GetMapping("/all")
+    public String memorandumViewPage(Model model, @PageableDefault(page = 0, size = 15, sort = "memorandumId", direction = Sort.Direction.DESC) Pageable pageable, @RequestParam(value = "search", required = false) String search, HttpSession currentSession) {
+
+        PoliceEntity policeEntity = memorandumCRUD.makePoliceEntityWithSessionPoliceId(memorandumCRUD.changeStringPoliceIdLongPoliceId(currentSession));
+    //        검색어가 없는 경우
+        Page<MemorandumDto> memorandumDtoPage = memorandumCRUD.findAllMemoNoSearch(policeEntity, pageable);
+    //        검색어가 있는 경우
+        if (search != null) {
+            memorandumDtoPage = memorandumCRUD.findAllMemoWithSearch(search, pageable);
+        }
+
+    //        각 문서별 결재자 보이기
+        List<MemoApprovedMemberDto> memoApprovedMemberDtoList = memorandumCRUD.showApprovingMemberListEachMemo(currentSession, pageable);
+
+   //        Pagination 설정
+        Long total = memorandumDtoPage.getTotalElements();
+        int bockNum = 4;
+        int nowPage = memorandumDtoPage.getNumber() + 1;
+        int startPage = Math.max(1, memorandumDtoPage.getNumber() - bockNum);
+        int endPage = memorandumDtoPage.getTotalPages();
+
+        model.addAttribute("total", total);
+        model.addAttribute("nowPage", nowPage);
+        model.addAttribute("startPage", startPage);
+        model.addAttribute("endPage", endPage);
+
+        for(MemorandumDto each:memorandumDtoPage){
+            System.out.println("This is memo's title :"+each.getMemorandumTitle());
+        }
+    ```
 
 ### - 삭제(delete)
   - :label: 결재문서를 삭제하면, 결재문서 내용, 첨부 파일도 삭제됩니다.
