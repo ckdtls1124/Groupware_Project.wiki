@@ -1,5 +1,5 @@
-## - 구성
-  - # 전체 파일 구성 및 DB
+# - 구성
+  - ## 전체 파일 구성 및 DB
     |  서버단  |  View단  |
     | --- | --- |
     | <img height="400px" src="https://user-images.githubusercontent.com/116870719/234191888-978aae01-9e75-4576-988b-0d0bf7f6b7e7.png"/> | <img height="200px" src="https://user-images.githubusercontent.com/116870719/234191716-a7527981-1f6c-4ace-b2c0-9cec2721bd73.png"/> |
@@ -16,9 +16,9 @@
     public class MemorandumService implements MemorandumCRUD{}
     ```
 
-## - 결재문서
+# - 결재문서
 
-### - 선행 조건
+## - 선행 조건
   - :label: **ApprovingMemberAllEntity** : 회원가입 시, ApprovingMemberAllEntity라는 결재선 테이블에 '이름', '부서명' 이 들어갑니다.
     ```java
         //경찰관 추가 form Post
@@ -41,7 +41,7 @@
           currentPoliceIdSession.setAttribute("currentPoliceId", policeId.toString());
     ``` 
 
-### - 작성(create)
+## - 작성(create)
 
   - :label: **List\<AprovingMemberAllDto\>** : 작성 페이지로 이동시에는 [전체 결재자 목록](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%84%A0%ED%96%89-%EC%A1%B0%EA%B1%B4-1)을 전달합니다. 
     ```java
@@ -58,12 +58,12 @@
   - :label: **MemorandumCRUD, MemorandumFileService** : 작성을 실행하면, [결재선이 지정](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%83%9D%EC%84%B1create)되고, 결재문서, [결재문서 첨부파일](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%B2%A8%EB%B6%80create)이 작성(또는 생성) 됩니다.
 
 
-### - 수정(update)
+## - 수정(update)
 
   - :label: 수정을 하기 위해서, 특정 결재문서를 들어가면 해당 결재문서의 내용, 첨부 파일, 결재선을 출력합니다.
   - :label: 수정을 실행하면, Thymeleaf에 받은 데이터를 주입하고 작성(또는 생성)을 재 실행합니다.
 
-### - 조회(read)
+## - 조회(read)
   - :label: **[org.springframework.data.domain.pageable](https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/domain/Pageable.html)** : 결재문서 조회는 springframework의 pageable 인터페이스로 페이지별 리스트를 출력합니다.
     > ❗ org.springframework.data.domain.pageable vs java.awt.print.pageable ❗
 
@@ -100,32 +100,32 @@
           }
       ```
 
-### - 삭제(delete)
+## - 삭제(delete)
   - :label: 결재문서를 삭제하면, 결재문서 내용, 첨부 파일도 삭제됩니다.
 
-## - 결재선
+# - 결재선
 
-### - 선행 조건
+## - 선행 조건
 
-### - 생성(create)
+## - 생성(create)
 
-### - 지정(update)
+## - 지정(update)
 
-### - 삭제(delete)
+## - 삭제(delete)
 
-## - 첨부 파일
+# - 첨부 파일
 
-### - 선행 조건
+## - 선행 조건
 
-### - 첨부(create)
+## - 첨부(create)
 
-### - 조회(read)
+## - 조회(read)
 
-### - 수정(update)
+## - 수정(update)
 
-### - 삭제(delete)
+## - 삭제(delete)
 
-## View
+# View
 
 
 
