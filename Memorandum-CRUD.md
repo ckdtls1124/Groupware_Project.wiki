@@ -8,8 +8,18 @@
 ## - 문서
 
 ### 작성(create)
+  - :label: **HttpSession, Principal** : 결재문서 CRUD를 하기 위해서는 로그인한 정보를 HttpSession에 저장하는 작업이 선행되어야 합니다.
+    ```java
+    //    현재 로그인한 경찰관에 대한, ID 값을 Session에 넣는다.
+      @GetMapping("/index")
+      public String index(HttpServletRequest request, HttpSession currentPoliceIdSession, Model model){
+          Principal principal = request.getUserPrincipal();
+          Long policeId= policeLoginService.findPoliceIdByEmail(principal.getName());
+          currentPoliceIdSession.setAttribute("currentPoliceId", policeId.toString());
+    ```
 
-```
+
+```java
 //  작성 ==========================================================================
 
     //    결재 문서 작성 페이지 이동
