@@ -15,6 +15,24 @@
 ## - 결재문서
 
 ### - 선행 조건
+  - :label: **ApprovingMemberAllEntity** : 회원가입 시, ApprovingMemberAllEntity라는 결재선 테이블에 '이름', '부서명' 이 들어갑니다.
+    ```java
+    @Controller
+    @RequestMapping("/police")
+    @RequiredArgsConstructor
+    public class PoliceController {
+
+        //경찰관 추가 form Post
+    @PostMapping("/insert")
+    public String policeAdd(PoliceDto policeDto) {
+    //        경찰관 가입 시, ApprovingMemberAllEntity에 경찰이름, 부서명 넣기
+        memorandumService.addApprovingMemberAllEntity(policeDto.getPoliceName(), policeDto.getDept().getDeptName());
+        policeService.policeAdd(policeDto);
+        return "redirect:/index";
+    }
+    }
+    ```
+
   - :label: **HttpSession, Principal** : 결재문서 CRUD를 하기 위해서는 로그인한 정보를 HttpSession에 저장하는 작업이 선행되어야 합니다.
     ```java
     //    현재 로그인한 경찰관에 대한, ID 값을 Session에 넣는다.
@@ -43,8 +61,8 @@
 
 ### 작성(create)
 
-  - :label: 작성 페이지로 이동시에는 전체 결재자 목록을 전달한다. 
-  - :label: 작성을 실행하면, 결재선이 지정되고, 결재문서, 결재문서 첨부파일이 들어간다.
+  - :label: **List<AprovingMemberAllDto>** : 작성 페이지로 이동시에는 전체 결재자 목록을 전달한다. 
+  - :label: **MemorandumCRUD, MemorandumFileService** : 작성을 실행하면, 결재선이 지정되고, 결재문서, 결재문서 첨부파일이 들어간다.
     ```java
     @Controller
     @RequestMapping("/memo")
