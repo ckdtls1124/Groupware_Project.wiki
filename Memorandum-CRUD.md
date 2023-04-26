@@ -124,7 +124,7 @@
         Long policeIdLong = memorandumService.changeStringPoliceIdLongPoliceId(currentSession);
         memorandumService.updateApprovedInMemoApprovingMember(index, policeIdLong, memorandumId);
         return new ResponseEntity<>(index, HttpStatus.OK);
-    }
+       }
     ```
 
 ## - 삭제(delete)
