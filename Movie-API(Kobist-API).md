@@ -14,7 +14,7 @@
   - :label: 영화(Kobis API) API는 DB 테이블이 없습니다. 
 
 # - API 접속 
-  - :label: **일간박스오피스 조회, HttpURLConnection** : 영화 API에서 제공하는 URL을 HttpURLConnection 클래스로 접근하여 데이터 추출 <br>
+  - ## :label: **일간박스오피스 조회, HttpURLConnection** : 영화 API에서 제공하는 URL을 HttpURLConnection 클래스로 접근하여 데이터 추출 <br>
     > ***URL*** : searchDailyBoxOfficeList.json?key={keyvalue}&_targetDt={yyyyMMdd}_
 
       ```java
@@ -47,7 +47,7 @@
           return sb.toString();
        }
       ```
-  - 🎥 **금주 및 차주 개봉작 조회** : 금주 및 차주 개봉작을 조회하는 기능 _customized_. 해당 기능은 50개의 영화를 전체 조회(searchMovieList)하는 것이 선행되어야 합니다. <br> 
+  - ## 🎥 **금주 및 차주 개봉작 조회** : 금주 및 차주 개봉작을 조회하는 기능 _customized_. 해당 기능은 50개의 영화를 전체 조회(searchMovieList)하는 것이 선행되어야 합니다. <br> 
     > ***URL*** : searchMovieList.json?key={key value}&_openStartDt=2023&openEndDt=2023_&itemPerPage=50
     ```java
     //    금주 및 차주 개봉작 조회
@@ -67,6 +67,19 @@
 
 
 # - JSON 처리
+  - ## 🏷️ **ObjectMapper** : 영화 API에 접속하여 받은 데이터를 ObjectMapper 클래스를 이용해, DTO의 필드로 연결
+  ```java
+      //    Movie API로 출력된 dailyBoxOffice의 String을 Java 객체로 변환
+    public static DailyBoxOfficeListContainer returnDailyMovieBoxOfficeList(String movieAPIResult) throws  JsonProcessingException {
+        ObjectMapper movieObjectMapper = new ObjectMapper();
+        DailyBoxOfficeListContainer movieResponse = movieObjectMapper.readValue(movieAPIResult,  DailyBoxOfficeListContainer.class);
+
+        return movieResponse;
+    }
+  ```
+
+
+
 
 # - View 
 
