@@ -65,6 +65,7 @@
   > org.springframework.data.domain.pageable vs java.awt.print.pageable ❗ 서로 다르다.
 
 ### - 삭제(delete)
+  - :label: 결재문서를 삭제하면, 결재문서 내용, 첨부 파일도 삭제됩니다.
 
 ## - 결재선
 
