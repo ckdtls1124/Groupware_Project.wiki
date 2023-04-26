@@ -35,14 +35,14 @@
     + [삭제(delete)](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%82%AD%EC%A0%9Cdelete-1)
   + [View](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#view)
 
-+ 영화 API(Kobis API)
-  + 구성
-  + API 접속
-  + JSON 처리
-  + View
++ [영화 API(Kobis API)](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API))
+  + [구성](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API)#--%EA%B5%AC%EC%84%B1)
+  + [API 접속](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API)#--api-%EC%A0%91%EC%86%8D)
+  + [JSON 처리](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API)#--json-%EC%B2%98%EB%A6%AC)
+  + [View](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API)#--view)
 
-+ Chatbot
-  + 구성
-  + Komoran API
-  + View
++ [Chatbot](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot)
+  + [구성](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot#--%EA%B5%AC%EC%84%B1)
+  + [Komoran API](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot#--komoran-api)
+  + [View](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot#--view)
 
