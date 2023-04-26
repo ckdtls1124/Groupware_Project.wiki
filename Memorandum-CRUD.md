@@ -220,6 +220,51 @@
 <br>
 
 ## - 첨부(create)
+  - ❗ 첨부파일을 넣을 시에는, 첨부파일이 들어갈 결재문서 조회가 선행됩니다. ❗  
+  - :label: **MultipartFile, UUID** : 찾은 결재문서의 ID와, MultipartFile 타입의 첨부문서를 [저장 경로](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%EC%84%A0%ED%96%89-%EC%A1%B0%EA%B1%B4-2)에 저장합니다. UUID를 이용하여, 동일한 파일일지라도, 서로 다른 이름을 만들어냅니다. 
+    ```java
+    @Value("${spring.servlet.multipart.location}")
+    private String uploadPath;
+    
+     //   작성============================================
+    public Long putFileIntoDB(MultipartFile multiFile, MemorandumDto memorandumDto, Long memorandumId, Long sessionPoliceIdLong) throws IOException {
+
+    //        작성한 결재 문서 찾기
+        Optional<MemorandumEntity> memorandumEntity = memorandumRepository.findById(memorandumId);
+
+        if (memorandumEntity.isPresent() && !multiFile.isEmpty()) {
+
+            String origName = multiFile.getOriginalFilename();
+            String uuid = UUID.randomUUID().toString();
+            String extension = origName.substring(origName.lastIndexOf("."));
+
+            System.out.println("This is extension in file's original name :" + extension);
+
+            String savedName = uuid + extension;
+            String savedPath = uploadPath + savedName;
+
+    //            경찰 Entity 넣기
+    //                현재 Session 값을 Long 타입으로 변환하여, 해당 값을 가지고 있는 Police Entity를 넣는다.
+            PoliceEntity policeEntity = new PoliceEntity();
+            policeEntity.setPoliceId(sessionPoliceIdLong);
+
+
+    //        위에서 찾은 memorandumEntity를 넣는다.
+            MemorandumFileEntity memoFile = MemorandumFileEntity.builder().memorandumFileOriginalName(origName).memorandumFileSavedName(savedName).memorandumFilePath(savedPath).memorandumEntity(memorandumEntity.get()).police(policeEntity).build();
+
+            multiFile.transferTo(new File(savedPath));
+
+            MemorandumFileEntity savedFile = memorandumFileRepository.save(memoFile);
+
+            return savedFile.getMemorandumFileId();
+
+        }
+
+        return null;
+
+    }
+    //   작성============================================
+    ```
 
 <br>
 <br>
