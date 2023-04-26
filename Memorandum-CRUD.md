@@ -62,17 +62,8 @@
 ### - 작성(create)
 
   - :label: **List\<AprovingMemberAllDto\>** : 작성 페이지로 이동시에는 전체 결재자 목록을 전달합니다. 
-  - :label: **MemorandumCRUD, MemorandumFileService** : 작성을 실행하면, 결재선이 지정되고, 결재문서, 결재문서 첨부파일이 들어갑니다.
     ```java
-    @Controller
-    @RequestMapping("/memo")
-    @RequiredArgsConstructor
-    public class MemorandumController {
-    //  작성 ==========================================================================
-    
-    //    결재 문서 작성 페이지 이동
-    @GetMapping({"/memoWritePage"})
-    public String memorandumWritePage(MemorandumDto memorandumDto, Model model) {
+
     //    결재문서의 결재자 선택을 위해, 전체 경찰의 이름, 부서명 반환
         List<ApprovingMemberAllDto> approvingMemberNameDeptList = memorandumCRUD.showAllApprovingMemberNameDeptSelectedMemo();
 
@@ -81,12 +72,9 @@
         model.addAttribute("approveMemberNameDept", approvingMemberNameDeptList);
         model.addAttribute("MemorandumDto", memorandumDto);
         return "memorandum/MemorandumWrite";
-         }
-
-    //    결재 문서 작성
-    @PostMapping("/write")
-    public String memorandumWrite(MemorandumDto memorandumDto, @RequestParam("file") List<MultipartFile> files, HttpSession currentSession, @RequestParam("policeName") String policeName) throws IOException {
-    
+    ```
+  - :label: **MemorandumCRUD, MemorandumFileService** : 작성을 실행하면, 결재선이 지정되고, 결재문서, 결재문서 첨부파일이 들어갑니다.
+    ```java
     //            현재 Police ID를 Session에서 받아온다.
         Long policeIdLong = memorandumCRUD.changeStringPoliceIdLongPoliceId(currentSession);
 
@@ -107,6 +95,8 @@
     ```
 
 ### - 수정(update)
+
+  - 
 
 ### - 조회(read)
 
