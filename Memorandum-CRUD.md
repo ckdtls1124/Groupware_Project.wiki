@@ -6,8 +6,7 @@
 
   - **Serivce의 MemorandumService 클래스는 MemorandumCRUD 인터페이스를 Override**
     <br>
-    :heavy_exclamation_mark: 필요한 기능은 MemorandumCRUD에 추상 메소드를 제작 후, Service 단에서 구현하여,
-    모든 기능을 직관적으로 볼 수 있다.
+    :heavy_exclamation_mark: 이를 통해, 사용되고 있는 기능을 직관적으로 볼 수 있다.
     ```java
     public interface MemorandumCRUD{}
     public class MemorandumService implements MemorandumCRUD{}
