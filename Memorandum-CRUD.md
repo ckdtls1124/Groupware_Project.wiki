@@ -118,24 +118,7 @@
 
 ## View
 
-## - 영화API(Kobis API)
 
-### - 구성 
-
-### - API 접속
-
-### - JSON 처리
-
-### - View 
-
-## - Chatbot
-
-### - 구성
-
-### - Komoran API
-
-### - View
- 
 
 
 
