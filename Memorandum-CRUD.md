@@ -61,6 +61,8 @@
   - :label: 수정을 실행하면, Thymeleaf에 받은 데이터를 주입하고 작성(또는 생성)을 재 실행합니다.
 
 ### - 조회(read)
+  - :label: **[org.springframework.data.domain.pageable](https://docs.spring.io/spring-data/commons/docs/current/api/org/springframework/data/domain/Pageable.html)** : 결재문서 조회는 springframework의 pageable 인터페이스로 페이지별 리스트를 출력합니다.
+  > org.springframework.data.domain.pageable vs java.awt.print.pageable ❗ 서로 다르다.
 
 ### - 삭제(delete)
 
