@@ -303,6 +303,9 @@
 
 # View
 
+## - 페이지 구분 
+
+  - 🏷️ MemorandumWrite.html 과 MemorandumUpdate.html을 구분한 이유 : 결재문서 수정 시에는, 수정하고자 하는 결재문서의 데이터를 View에 전달해야 하기 때문입니다.
 
 
 
