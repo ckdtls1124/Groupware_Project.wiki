@@ -260,7 +260,7 @@
 
 ## - 첨부파일 다운로드
   - ❗ [RFC-3986 Uniform Resource Identifier](https://datatracker.ietf.org/doc/html/rfc3986#section-1.1)
-  - ❓ header(HttpHeaders.CONTENT_DISPOSITION, contentDisposition) ❓ 
+  - :label: 결재문서 상세 조회 후, 파일명을 클릭하면 실행됩니다.
   - :label: **UrlResource, UriUtils, HttpHeaders** :  [Content_Disposition](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Disposition)에 따라, ``` "attachment; filename=\""+encodedFileName+"\"" ``` 를 HttpHeaders에 설정하여 다운로드를 가능케 하고, Body에 UrlResource 객체를 주입합니다. 
     ```java
     //    첨부 파일 다운로드
