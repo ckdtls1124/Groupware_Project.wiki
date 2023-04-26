@@ -258,17 +258,10 @@
 <br>
 <br>
 
-## - 조회(read)
-  - :label: 결재문서 조회를 먼저 실행한 후, 해당 결재문서 ID의 첨부파일을 조회합니다.
-
-
-<br>
-<br>
-
 ## - 첨부파일 다운로드
   - ❗ [RFC-3986 Uniform Resource Identifier](https://datatracker.ietf.org/doc/html/rfc3986#section-1.1)
   - ❓ header(HttpHeaders.CONTENT_DISPOSITION, contentDisposition) ❓ 
-  - :label: **UrlResource, UriUtils, HttpHeaders** :  [Content_Disposition](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Disposition)에 따라, "attachment; filename=\""+encodedFileName+"\""를 HttpHeaders에 설정하여 다운로드를 가능케 하고, Body에 UrlResource 객체를 주입합니다. 
+  - :label: **UrlResource, UriUtils, HttpHeaders** :  [Content_Disposition](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Content-Disposition)에 따라, ``` "attachment; filename=\""+encodedFileName+"\"" ``` 를 HttpHeaders에 설정하여 다운로드를 가능케 하고, Body에 UrlResource 객체를 주입합니다. 
     ```java
     //    첨부 파일 다운로드
     @GetMapping("/attach/{id}")
@@ -282,6 +275,12 @@
         return ResponseEntity.ok().header(HttpHeaders.CONTENT_DISPOSITION, contentDisposition).body(resource);
     }
     ```
+
+<br>
+<br>
+
+## - 조회(read)
+  - :label: 결재문서 조회를 먼저 실행한 후, 해당 결재문서 ID의 첨부파일을 조회합니다.
 
 
 <br>
