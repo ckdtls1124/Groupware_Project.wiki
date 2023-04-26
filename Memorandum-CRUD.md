@@ -107,7 +107,8 @@
 # - 결재선
 
 ## - 선행 조건
-  - :label: 경찰관이 회원가입을 하게 되면, [Approving_member entity](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#%EC%A0%84%EC%B2%B4-%ED%8C%8C%EC%9D%BC-%EA%B5%AC%EC%84%B1-%EB%B0%8F-db)로 경찰관의 '이름', '부서명'이 들어갑니다.
+  - ❗ 결재선은 [Approved_member](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#%EC%A0%84%EC%B2%B4-%ED%8C%8C%EC%9D%BC-%EA%B5%AC%EC%84%B1-%EB%B0%8F-db)테이블입니다.
+  - :label: 경찰관이 회원가입을 하게 되면, [Approving_member](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#%EC%A0%84%EC%B2%B4-%ED%8C%8C%EC%9D%BC-%EA%B5%AC%EC%84%B1-%EB%B0%8F-db)테이블로 경찰관의 '이름', '부서명'이 들어갑니다.
 
 ## - 생성(create)
 
