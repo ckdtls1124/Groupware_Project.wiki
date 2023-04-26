@@ -1,4 +1,4 @@
-## - Overview
+## - 구성
   - 전체 파일
     |  서버단  |  View단  |
     | --- | --- |
@@ -14,7 +14,7 @@
 
 ## - 결재문서
 
-### 선행 조건
+### - 선행 조건
   - :label: **HttpSession, Principal** : 결재문서 CRUD를 하기 위해서는 로그인한 정보를 HttpSession에 저장하는 작업이 선행되어야 합니다.
     ```java
     //    현재 로그인한 경찰관에 대한, ID 값을 Session에 넣는다.
@@ -93,3 +93,49 @@
 ### 조회(read)
 
 ### 삭제(delete)
+
+## - 결재선
+
+### - 선행 조건
+
+### - 생성(create)
+
+### - 지정(update)
+
+### - 삭제(delete)
+
+## - 첨부 파일
+
+### - 선행 조건
+
+### - 첨부(create)
+
+### - 조회(read)
+
+### - 수정(update)
+
+### - 삭제(delete)
+
+## View
+
+## - 영화API(Kobis API)
+
+### - 구성 
+
+### - API 접속
+
+### - JSON 처리
+
+### - View 
+
+## - Chatbot
+
+### - 구성
+
+### - Komoran API
+
+### - View
+ 
+
+
+
