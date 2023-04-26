@@ -81,7 +81,7 @@
    <img width="500px" src="https://user-images.githubusercontent.com/116870719/234595496-cd66dae4-5ae5-4849-8cc2-49f9e7b32c94.png"/>
 
 ## - 금주 및 차주 개봉예정 영화(_customized_) Service단 [-코드보기](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot#--service%EB%8B%A8)
-
+  - :label: **```java WeekFields.ISO.weekOfYear() ```** : WeekFields 클래스의 ISO 필드 weekOfYear() 메소드로 금주 및 차주를 개봉일자와 비교
 
 
 ## - View 
