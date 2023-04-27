@@ -44,7 +44,7 @@
   + [금주 및 차주 개봉예정 영화 customized ](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API)#--%EA%B8%88%EC%A3%BC-%EB%B0%8F-%EC%B0%A8%EC%A3%BC-%EA%B0%9C%EB%B4%89%EC%98%88%EC%A0%95-%EC%98%81%ED%99%94customized-service%EB%8B%A8--%EC%BD%94%EB%93%9C%EB%B3%B4%EA%B8%B0)
   + [View](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API)#--view)
 
-+ [Chatbot(with 영화(Kobis) API)](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot(with-%EC%98%81%ED%99%94(Kobis)-API))
++ [Chatbot_with 영화(Kobis) API](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot_with-%EC%98%81%ED%99%94(Kobis)-API)
   + [구성](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot(with-%EC%98%81%ED%99%94(Kobis)-API)#--%EA%B5%AC%EC%84%B1)
   + [Komoran API](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot(with-%EC%98%81%ED%99%94(Kobis)-API)#--komoran-api)
   + [Service단](https://github.com/ckdtls1124/Groupware_Project/wiki/Chatbot(with-%EC%98%81%ED%99%94(Kobis)-API)#--service%EB%8B%A8)
