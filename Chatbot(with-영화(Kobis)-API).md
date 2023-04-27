@@ -3,6 +3,11 @@
   | --- | --- |
   | <img src="https://user-images.githubusercontent.com/116870719/234600023-536ffce6-4b70-40c5-9610-8d69cf117d89.png"/> | <img src="https://user-images.githubusercontent.com/116870719/234601001-7e01e991-0aab-41ab-90f6-386618efcf0b.png"/> |
 
+  | DB |
+  | --- |
+  | <img src="https://user-images.githubusercontent.com/116870719/234747630-44518a21-81f2-4669-b15c-c5fa62c994c5.png" /> |
+
+
 
 ## - 🔗[Komoran API](https://docs.komoran.kr/)
   - 🏷️ **형태소 분석기** : 한국어 형태소 분석기
