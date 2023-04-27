@@ -7,6 +7,11 @@
 ## - 🔗[Komoran API](https://docs.komoran.kr/)
   - 🏷️ **형태소 분석기** : 한국어 형태소 분석기
   - 본 API를 사용하여, Chatbot 기능 구현에 있어, 한국어를 분석하고 사용자의 요청에 알맞은 답변을 제시하도록 함.
+  
+  | 입출력 구문 |
+  | --- |
+  | <img src="https://user-images.githubusercontent.com/116870719/234746631-03b0cb7b-3c06-4cc7-bb1a-d2a933d4f31c.png"/> |
+
 
 ## - Service단
   - 🏷️ **일일 박스오피스**
