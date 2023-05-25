@@ -39,7 +39,7 @@
 
 + [영화 API(Kobis API)](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobis-API))
   + [구성](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobis-API)#--%EA%B5%AC%EC%84%B1)
-  + [API 접속](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API)#--api-%EC%A0%91%EC%86%8D)
+  + [API 접속](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobis-API)#--api-%EC%A0%91%EC%86%8D)
   + [JSON 처리](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API)#--json-%EC%B2%98%EB%A6%AC)
   + [금주 및 차주 개봉예정 영화 customized ](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API)#--%EA%B8%88%EC%A3%BC-%EB%B0%8F-%EC%B0%A8%EC%A3%BC-%EA%B0%9C%EB%B4%89%EC%98%88%EC%A0%95-%EC%98%81%ED%99%94customized-service%EB%8B%A8--%EC%BD%94%EB%93%9C%EB%B3%B4%EA%B8%B0)
   + [View](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API)#--view)
