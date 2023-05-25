@@ -37,7 +37,7 @@
   + [View](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#view)
     + [페이지 구분](https://github.com/ckdtls1124/Groupware_Project/wiki/Memorandum-CRUD#--%ED%8E%98%EC%9D%B4%EC%A7%80-%EA%B5%AC%EB%B6%84)
 
-+ [영화 API(Kobis API)](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API))
++ [영화 API(Kobis API)](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobis-API))
   + [구성](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API)#--%EA%B5%AC%EC%84%B1)
   + [API 접속](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API)#--api-%EC%A0%91%EC%86%8D)
   + [JSON 처리](https://github.com/ckdtls1124/Groupware_Project/wiki/Movie-API(Kobist-API)#--json-%EC%B2%98%EB%A6%AC)
